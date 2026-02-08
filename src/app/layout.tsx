@@ -1,0 +1,1 @@
+import'./globals.css';export const metadata={title:'HumanCheck - AI Detection'};export default function L({children}:{children:React.ReactNode}){return<html lang='en'><body className='bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white min-h-screen'>{children}</body></html>}
